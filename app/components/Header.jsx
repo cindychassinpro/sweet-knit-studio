@@ -4,14 +4,14 @@ import Button from './Button'
 const Header = () => {
   return (
     <div>
-      <header className="w-full border-b-4 border-dotted border-beige-dark py-10 grid grid-cols-1 xl:grid-cols-[1fr_auto_1fr] items-center">
+      <header className="w-full border-b-4 border-dotted border-beige-dark py-5 xl:py-10 grid grid-cols-1 xl:grid-cols-[1fr_auto_1fr] items-center">
   
         {/* Colonne gauche : vide mais seulement en desktop */}
         <div className="hidden sm:block"></div>
 
         {/* Colonne centre : ton logo */}
         <div className="flex justify-center">
-         <img src="/logo.PNG" alt="Sweet Knit Logo" className="max-h-24 h-auto w-auto xl:max-h-40" />
+         <img src="/logo.PNG" alt="Sweet Knit Logo" className="max-h-14 h-auto w-auto xl:max-h-40" />
         </div>
 
         {/* Colonne droite : menu */}
@@ -27,7 +27,8 @@ const Header = () => {
       </header>
 
       {/* Version mobile des liens */}
-        <div className="flex xl:hidden justify-center items-center gap-4 text-base border-b-4 border-dotted border-beige-dark py-10">
+        <div className="flex xl:hidden justify-center items-center gap-4 text-sm border-b-4 border-dotted border-beige-dark 
+        py-5">
           <Button variant="secondary">
             Se connecter
           </Button>
