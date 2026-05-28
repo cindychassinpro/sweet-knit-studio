@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "@fontsource/lato/300.css";        /* Lato Light */
+@import "@fontsource/lato/300-italic.css"; /* Lato Light Italic */
+@import "@fontsource/lato/400.css";        /* Lato Regular */
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-pink-lighter: #FFF7F5;
+  --color-pink-light: #FEEDEB;
+  --color-pink-dark: #FCC5BF;
+  --color-beige-light: #EFEBEA;
+  --color-beige-dark: #CEC2BE;
+  --color-purple-light: #EBEAFE;
+  --color-purple-dark: #D4D3FC;
+  --color-green-light: #E6F2F4;
+  --color-green-dark: #C2E1E4;
+  --color-blue-light: #EEF2F6;
+  --color-blue-dark: #C3D0DE;
+  --color-yellow-light: #F8F2E6;
+  --color-yellow-dark: #EDDCB9;
+  --color-text-title: #473B38;
+  --color-text-body: #392F2C;
+  --font-sans: "Lato", sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
